@@ -3,6 +3,7 @@ using System.Runtime.CompilerServices;
 using Unity.Collections;
 using Unity.Netcode;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerNetwork : NetworkBehaviour
 {
@@ -45,7 +46,7 @@ public class PlayerNetwork : NetworkBehaviour
     {
         if (!IsOwner) return;
 
-        if (Input.GetKeyDown(KeyCode.T))
+        if (Keyboard.current.tKey.wasPressedThisFrame)
         {
             spawnedObjectTransform = Instantiate(spawnedObjectPrefab);
             spawnedObjectTransform.GetComponent<NetworkObject>().Spawn(true);
@@ -57,21 +58,21 @@ public class PlayerNetwork : NetworkBehaviour
             {
                 intData = Random.Range(0, 100),
                 boolData = System.Convert.ToBoolean(Random.Range(0, 2)),
-                message = "Hello"    
+                message = "Hello"
             };
         }
 
-        if (Input.GetKeyDown(KeyCode.Y))
+        if (Keyboard.current.yKey.wasPressedThisFrame)
         {
             spawnedObjectTransform.GetComponent<NetworkObject>().Despawn(true);
         }
 
         Vector3 moveDir = Vector3.zero;
 
-        if (Input.GetKey(KeyCode.W)) moveDir.z = +1;
-        if (Input.GetKey(KeyCode.S)) moveDir.z = -1;
-        if (Input.GetKey(KeyCode.A)) moveDir.x = -1;
-        if (Input.GetKey(KeyCode.D)) moveDir.x = +1;
+        if (Keyboard.current.wKey.isPressed) moveDir.z = +1;
+        if (Keyboard.current.sKey.isPressed) moveDir.z = -1;
+        if (Keyboard.current.aKey.isPressed) moveDir.x = -1;
+        if (Keyboard.current.dKey.isPressed) moveDir.x = +1;
 
         float moveSpeed = 3f;
         transform.position += moveSpeed * Time.deltaTime * moveDir;
