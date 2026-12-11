@@ -3,10 +3,10 @@ guid: 751aa1b6637101946b2fdbb7aa27d6ad
 AssetOrigin:
   serializedVersion: 1
   productId: 196526
-  packageName: Starter Assets - ThirdPerson | Updates in new CharacterController package
-  packageVersion: 1.1.5
+  packageName: First Person + Third Person | Character Controllers
+  packageVersion: 2.0.2
   assetPath: Assets/StarterAssets/Mobile/UI/UI_Icon_Jump.png
-  uploadId: 691128
+  uploadId: 1032646
 TextureImporter:
   internalIDToNameTable:
   - first:

@@ -3,10 +3,10 @@ guid: b0fa70abd2a79904cb00b175dfd8ec7e
 AssetOrigin:
   serializedVersion: 1
   productId: 196526
-  packageName: Starter Assets - ThirdPerson | Updates in new CharacterController package
-  packageVersion: 1.1.5
+  packageName: First Person + Third Person | Character Controllers
+  packageVersion: 2.0.2
   assetPath: Assets/StarterAssets/Mobile/UI/UI_Icon_Sprint.png
-  uploadId: 691128
+  uploadId: 1032646
 TextureImporter:
   internalIDToNameTable:
   - first:
